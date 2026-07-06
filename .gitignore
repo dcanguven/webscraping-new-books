@@ -1,0 +1,6 @@
+books.json
+books.csv
+output/
+__pycache__/
+*.pyc
+.DS_Store
